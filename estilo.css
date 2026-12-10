@@ -139,10 +139,12 @@ aside {
 
 /* Video Animacion 2D */
 .video-storyboard {
-    flex: 1;
+    flex: 0 0 auto;
+    align-self: flex-start;
     display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 1fr;
     gap: 10px;
+    padding: 10px;
     border: 2px solid #03ff35;
     border-radius: 10px;
 }
@@ -169,10 +171,12 @@ iframe {
 }
 
 .video-motion-graphics {
-    flex: 1;
+    flex: 0 0 auto;
+    align-self: flex-start;
     display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 1fr;
     gap: 10px;
+    padding: 10px;
     border: 2px solid #03ff35;
     border-radius: 10px;
 }
@@ -194,7 +198,6 @@ main {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    border: 2px solid #03ff35;
     border-radius: 10px;
 }
 
