@@ -159,6 +159,15 @@ aside {
     display: block;
 }
 
+video,
+iframe {
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+}
+
 .video-motion-graphics {
     flex: 1;
     display: grid;
