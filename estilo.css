@@ -138,12 +138,14 @@ aside {
 }
 
 /* Video Animacion 2D */
+
 .video-storyboard {
-    flex: 0 0 auto;
+    flex: 1 1 0;
     align-self: flex-start;
     display: grid;
     grid-template-columns: 1fr;
     gap: 10px;
+    min-width: 0; 
     padding: 10px;
     border: 2px solid #03ff35;
     border-radius: 10px;
@@ -171,11 +173,12 @@ iframe {
 }
 
 .video-motion-graphics {
-    flex: 0 0 auto;
+    flex: 1 1 0;
     align-self: flex-start;
     display: grid;
     grid-template-columns: 1fr;
     gap: 10px;
+    min-width: 0;
     padding: 10px;
     border: 2px solid #03ff35;
     border-radius: 10px;
@@ -196,7 +199,7 @@ main {
     flex: 1;
     min-width: 0;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 20px;
     border-radius: 10px;
 }
@@ -252,11 +255,15 @@ main {
 
 /* Video Reel*/
 .video-reel{
-    flex: 1;
+    flex: 1 1 0;
+    min-width: 0;
     display: flex;
+    flex-direction: column;
     gap: 0px;
+    padding: 0px;
     border: 2px solid #03ff35;
     border-radius: 10px;
+    overflow: hidden;
 }
 
 .video-box-reel {
@@ -268,7 +275,11 @@ main {
 
 .video-box-reel video {
     width: 100%;
+    max-width: 100%;           /* anula el límite de 640px */
+    height: auto;
+    aspect-ratio: 16 / 9;
     display: block;
+    border: none;
 }
 
 /* Trabajos */
